@@ -9,7 +9,8 @@
     <body>
         <h1>Otsikko</h1>
         <p>Kappale</p1>
-        <p>olen justus ja tämä on netti sivu</p>
+        <p>olen justus ja tämä on netti sivu ja se on kiva
+        </p>
     
     </body>
 </html>
